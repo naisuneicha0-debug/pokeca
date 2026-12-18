@@ -1,75 +1,12 @@
 [
   {
-    "card_name": "〔状態A-〕コンセプトパック第3弾 ポケキュンコレクション(1ED/CP3){-}",
-    "set_code": null,
-    "rarity": "未開封BOX",
-    "buy_price": null,
-    "sell_price": 5080000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔状態A-〕コンセプトパック第1弾 マグマ団VSアクア団 ダブルクライシス(CP1){-}",
-    "set_code": null,
-    "rarity": "未開封BOX",
-    "buy_price": null,
-    "sell_price": 1240000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔状態A-〕コンセプトパック第2弾 伝説キラコレクション(CP2){-}",
-    "set_code": null,
-    "rarity": "未開封BOX",
-    "buy_price": null,
-    "sell_price": 1980000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔状態A-〕強化拡張パック『ひかる伝説』(SM3+){-}",
-    "set_code": null,
-    "rarity": "未開封BOX",
-    "buy_price": null,
-    "sell_price": 898000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔PSA10鑑定済〕リーリエ(SR仕様)",
-    "set_code": "397/SM-P",
-    "rarity": "P",
-    "buy_price": null,
-    "sell_price": 10800000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔PSA10鑑定済〕スカル団ごっこピカチュウ",
-    "set_code": "013/SM-P",
-    "rarity": "P",
-    "buy_price": null,
-    "sell_price": 2380000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔※状態難/PSA10鑑定済〕スカル団ごっこピカチュウ",
-    "set_code": "013/SM-P",
-    "rarity": "P",
-    "buy_price": null,
-    "sell_price": 2280000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
     "card_name": "〔予約販売〕★ポケカ100万円福袋★{￥1,000,000}",
     "set_code": null,
     "rarity": "福袋",
     "buy_price": null,
     "sell_price": 1000000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔予約販売〕★ポケカ50万円福袋★{￥500,000}",
@@ -78,79 +15,133 @@
     "buy_price": null,
     "sell_price": 500000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔状態A-〕コンセプトパック第3弾 ポケキュンコレクション(1ED/CP3){-}",
+    "set_code": null,
+    "rarity": "未開封BOX",
+    "buy_price": null,
+    "sell_price": 5080000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔状態A-〕コンセプトパック第1弾 マグマ団VSアクア団 ダブルクライシス(CP1){-}",
+    "set_code": null,
+    "rarity": "未開封BOX",
+    "buy_price": null,
+    "sell_price": 1240000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔状態A-〕コンセプトパック第2弾 伝説キラコレクション(CP2){-}",
+    "set_code": null,
+    "rarity": "未開封BOX",
+    "buy_price": null,
+    "sell_price": 1980000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔状態A-〕強化拡張パック『ひかる伝説』(SM3+){-}",
+    "set_code": null,
+    "rarity": "未開封BOX",
+    "buy_price": null,
+    "sell_price": 898000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔PSA10鑑定済〕リーリエ(SR仕様)",
+    "set_code": "397/SM-P",
+    "rarity": "P",
+    "buy_price": null,
+    "sell_price": 10800000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔PSA10鑑定済〕スカル団ごっこピカチュウ",
+    "set_code": "013/SM-P",
+    "rarity": "P",
+    "buy_price": null,
+    "sell_price": 2380000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
+  },
+  {
+    "card_name": "〔※状態難/PSA10鑑定済〕スカル団ごっこピカチュウ",
+    "set_code": "013/SM-P",
+    "rarity": "P",
+    "buy_price": null,
+    "sell_price": 2280000,
+    "source_site": "カードラッシュ",
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔※状態難/PSA10鑑定済〕ギラティナEX",
     "set_code": "146/BW-P",
     "rarity": "P",
     "buy_price": null,
-    "sell_price": 12800000,
+    "sell_price": 11800000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
-  },
-  {
-    "card_name": "〔PSA10鑑定済〕ひかるカブトプス{旧裏}",
-    "set_code": null,
-    "rarity": null,
-    "buy_price": null,
-    "sell_price": 7280000,
-    "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔PSA10鑑定済〕ピチュー LV.5(エラー修正版){旧裏}",
     "set_code": null,
     "rarity": "★",
     "buy_price": null,
-    "sell_price": 1180000,
+    "sell_price": 1080000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔PSA8鑑定済〕ルギア(1ED/クリスタルタイプ)",
     "set_code": "090/087",
     "rarity": "☆",
     "buy_price": null,
-    "sell_price": 1780000,
+    "sell_price": 1680000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔※状態難/PSA10鑑定済〕ゲンガー(カードe)",
     "set_code": "044/088",
     "rarity": "★",
     "buy_price": null,
-    "sell_price": 3780000,
+    "sell_price": 3480000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔※状態難/PSA10鑑定済〕ツクシのハッサム(VS)",
     "set_code": "013/141",
     "rarity": "★",
     "buy_price": null,
-    "sell_price": 698000,
+    "sell_price": 648000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔※状態難/PSA9鑑定済〕リーリエ(SR仕様)",
     "set_code": "397/SM-P",
     "rarity": "P",
     "buy_price": null,
-    "sell_price": 5980000,
+    "sell_price": 5480000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態B〕ルギア(1ED/クリスタルタイプ)",
     "set_code": "090/087",
     "rarity": "☆",
     "buy_price": null,
-    "sell_price": 3480000,
+    "sell_price": 2780000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ミュウツーEX(20thアニバーサリー){XY-P}",
@@ -159,7 +150,7 @@
     "buy_price": null,
     "sell_price": 748000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "ミミッキュ(ムンク/ファイル付未開封)",
@@ -168,7 +159,7 @@
     "buy_price": null,
     "sell_price": 2280000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ミミッキュ(ムンク/ファイル付未開封)",
@@ -177,7 +168,7 @@
     "buy_price": null,
     "sell_price": 1980000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態B〕ミミッキュ(ムンク/ファイル付未開封)",
@@ -186,7 +177,7 @@
     "buy_price": null,
     "sell_price": 1680000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕マリオピカチュウ",
@@ -195,7 +186,7 @@
     "buy_price": null,
     "sell_price": 2180000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕マリオピカチュウ(未開封)",
@@ -204,7 +195,7 @@
     "buy_price": null,
     "sell_price": 3980000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ルイージピカチュウ(未開封)",
@@ -213,7 +204,7 @@
     "buy_price": null,
     "sell_price": 2380000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ポンチョを着たピカチュウ(未開封)",
@@ -222,7 +213,7 @@
     "buy_price": null,
     "sell_price": 3280000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "ポンチョを着たピカチュウ",
@@ -231,7 +222,7 @@
     "buy_price": null,
     "sell_price": 1580000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "ギャラドスごっこピカチュウ(未開封)",
@@ -240,7 +231,7 @@
     "buy_price": null,
     "sell_price": 2980000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "リーリエ(SR仕様)",
@@ -249,7 +240,7 @@
     "buy_price": null,
     "sell_price": 7480000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕リーリエ(SR仕様)",
@@ -258,16 +249,16 @@
     "buy_price": null,
     "sell_price": 4980000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕リザードンEX(未開封)",
     "set_code": "276/XY-P",
     "rarity": "P",
     "buy_price": null,
-    "sell_price": 848000,
+    "sell_price": 798000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ひかるライチュウ{旧裏}",
@@ -276,7 +267,7 @@
     "buy_price": null,
     "sell_price": 648000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態B〕ピカチュウ(ムンク)",
@@ -285,7 +276,7 @@
     "buy_price": null,
     "sell_price": 798000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "〔状態A-〕ピカチュウ",
@@ -294,7 +285,7 @@
     "buy_price": null,
     "sell_price": 648000,
     "source_site": "カードラッシュ",
-    "fetched_at": "2026-12-17T21:44:45.179272+00:00"
+    "fetched_at": "2026-12-18T21:32:02.130250+00:00"
   },
   {
     "card_name": "_のピカチュウ:キラ",
@@ -303,7 +294,7 @@
     "buy_price": 350000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "わるいリザードン:1ED",
@@ -312,7 +303,7 @@
     "buy_price": 500000,
     "sell_price": 800000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "わるいリザードン:再販",
@@ -321,7 +312,7 @@
     "buy_price": 500000,
     "sell_price": 800000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アチャモ☆:再販",
@@ -330,7 +321,7 @@
     "buy_price": 1000000,
     "sell_price": 1300000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:なみのり",
@@ -339,7 +330,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:やきそば",
@@ -348,7 +339,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:伝説集合",
@@ -357,7 +348,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:全種",
@@ -366,7 +357,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:水炎",
@@ -375,7 +366,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:牡丹",
@@ -384,7 +375,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "アルセウス:神殿",
@@ -393,7 +384,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "エンテイ☆:再販",
@@ -402,7 +393,7 @@
     "buy_price": 400000,
     "sell_price": 650000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "キモリ☆:再販",
@@ -411,7 +402,7 @@
     "buy_price": 800000,
     "sell_price": 1100000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:HarukaUekura",
@@ -420,7 +411,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:KeitaMizuno",
@@ -429,7 +420,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:MahiroShinozaki",
@@ -438,7 +429,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:ShizukaKusakabe",
@@ -447,7 +438,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:ShunsukeTakemori",
@@ -456,7 +447,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ギザみみピチューM[ムービー]:TaiseiFujita",
@@ -465,7 +456,7 @@
     "buy_price": 500000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ゲンガーEX",
@@ -474,7 +465,7 @@
     "buy_price": 450000,
     "sell_price": 580000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "サンダース☆",
@@ -483,7 +474,7 @@
     "buy_price": 500000,
     "sell_price": 650000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "シャワーズ☆",
@@ -492,7 +483,7 @@
     "buy_price": 500000,
     "sell_price": 650000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "スイクン☆:再販",
@@ -501,7 +492,7 @@
     "buy_price": 400000,
     "sell_price": 600000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "スカル団ごっこピカチュウ",
@@ -510,7 +501,7 @@
     "buy_price": 750000,
     "sell_price": 1400000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ピカチュウ",
@@ -519,7 +510,7 @@
     "buy_price": 400000,
     "sell_price": 550000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ピカチュウ:トレーナーズ",
@@ -528,7 +519,7 @@
     "buy_price": 250000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ピカチュウ:初版",
@@ -537,7 +528,7 @@
     "buy_price": 250000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ブラッキー:キラ再販",
@@ -546,7 +537,7 @@
     "buy_price": 250000,
     "sell_price": 700000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ブラッキーEX",
@@ -555,7 +546,7 @@
     "buy_price": 400000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ブラッキーVMAX:SA",
@@ -564,7 +555,7 @@
     "buy_price": 420000,
     "sell_price": 550000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ポリゴン:ファンクラブ",
@@ -573,7 +564,7 @@
     "buy_price": 300000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ポンチョを着たピカチュウ",
@@ -582,7 +573,7 @@
     "buy_price": 450000,
     "sell_price": 600000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ポンチョを着たピカチュウ",
@@ -591,7 +582,7 @@
     "buy_price": 350000,
     "sell_price": 700000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ミュウ:キラ",
@@ -600,7 +591,7 @@
     "buy_price": 300000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ミュウ:赤",
@@ -609,7 +600,7 @@
     "buy_price": 340000,
     "sell_price": 600000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ミュウEX",
@@ -618,7 +609,7 @@
     "buy_price": 450000,
     "sell_price": 580000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ミュウex",
@@ -627,7 +618,7 @@
     "buy_price": 900000,
     "sell_price": 1300000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ミュウツーEX",
@@ -636,7 +627,7 @@
     "buy_price": 500000,
     "sell_price": 900000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ラティアス&ラティオスGX:SA",
@@ -645,7 +636,7 @@
     "buy_price": 400000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ラティアス☆:1ED",
@@ -654,7 +645,7 @@
     "buy_price": 1000000,
     "sell_price": 1300000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ラティアス☆:再販",
@@ -663,7 +654,7 @@
     "buy_price": 750000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ラティオス☆:1ED",
@@ -672,7 +663,7 @@
     "buy_price": 900000,
     "sell_price": 1200000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ラティオス☆:再販",
@@ -681,7 +672,7 @@
     "buy_price": 700000,
     "sell_price": 1000000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "リザードン",
@@ -690,7 +681,7 @@
     "buy_price": 350000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "リザードン",
@@ -699,7 +690,7 @@
     "buy_price": 300000,
     "sell_price": 650000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "リザードンEX",
@@ -708,7 +699,7 @@
     "buy_price": 400000,
     "sell_price": 800000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "ルイージピカチュウ",
@@ -717,7 +708,7 @@
     "buy_price": 520000,
     "sell_price": 750000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "レックウザVMAX:SA",
@@ -726,7 +717,7 @@
     "buy_price": 680000,
     "sell_price": 900000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "レックウザex",
@@ -735,7 +726,7 @@
     "buy_price": 200000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "勝利のリング",
@@ -744,7 +735,7 @@
     "buy_price": 280000,
     "sell_price": 600000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "水の都のラティアス",
@@ -753,7 +744,7 @@
     "buy_price": 380000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "水の都のラティオス",
@@ -762,7 +753,7 @@
     "buy_price": 360000,
     "sell_price": 500000,
     "source_site": "晴れる屋2",
-    "fetched_at": "2026-12-17T21:44:51.953241+00:00"
+    "fetched_at": "2026-12-18T21:32:08.596682+00:00"
   },
   {
     "card_name": "リザードン LV.76",
@@ -771,7 +762,7 @@
     "buy_price": 750000,
     "sell_price": null,
     "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
   },
   {
     "card_name": "ひかるリザードン LV.61",
@@ -780,16 +771,7 @@
     "buy_price": 1200000,
     "sell_price": null,
     "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
-  },
-  {
-    "card_name": "リザードン☆ δ-デルタ種",
-    "set_code": "PCG9 052/068",
-    "rarity": "SR",
-    "buy_price": 720000,
-    "sell_price": null,
-    "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
   },
   {
     "card_name": "ミュウ☆ δ-デルタ種",
@@ -798,7 +780,16 @@
     "buy_price": 720000,
     "sell_price": null,
     "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
+  },
+  {
+    "card_name": "リザードン☆ δ-デルタ種",
+    "set_code": "PCG9 052/068",
+    "rarity": "SR",
+    "buy_price": 720000,
+    "sell_price": null,
+    "source_site": "トレトク",
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
   },
   {
     "card_name": "リーリエ",
@@ -807,7 +798,7 @@
     "buy_price": 2200000,
     "sell_price": null,
     "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
   },
   {
     "card_name": "アセロラ",
@@ -816,447 +807,6 @@
     "buy_price": 860000,
     "sell_price": null,
     "source_site": "トレトク",
-    "fetched_at": "2026-12-17T21:44:52.389204+00:00"
-  },
-  {
-    "card_name": "未開封ブースターVMAX",
-    "set_code": "PROMO-186/S-P",
-    "rarity": "P",
-    "buy_price": 1600000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "リザードンEX",
-    "set_code": "PROMO-276/XY-P",
-    "rarity": "P",
-    "buy_price": 650000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "リザードンVMAX",
-    "set_code": "PROMO-104/S-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封リザードンEX",
-    "set_code": "PROMO-276/XY-P",
-    "rarity": "P",
-    "buy_price": 800000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封リザードンV",
-    "set_code": "PROMO-103/S-P",
-    "rarity": "P",
-    "buy_price": 1300000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "リザードン",
-    "set_code": "BW7-077/070",
-    "rarity": "UR",
-    "buy_price": 600000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "シャワーズVMAX",
-    "set_code": "PROMO-187/S-P",
-    "rarity": "P",
-    "buy_price": 600000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ギャラドスごっこピカチュウ",
-    "set_code": "151/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ギャラドスごっこピカチュウ",
-    "set_code": "PROMO-151/XY-P",
-    "rarity": "P",
-    "buy_price": 2000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "コイキングごっこピカチュウ",
-    "set_code": "150/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "サンダースVMAX",
-    "set_code": "PROMO-188/S-P",
-    "rarity": "P",
-    "buy_price": 550000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "スカル団ごっこピカチュウ",
-    "set_code": "PROMO-013/SM-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封スカル団ごっこピカチュウ",
-    "set_code": "PROMO-013/SM-P",
-    "rarity": "P",
-    "buy_price": 1300000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ゼクロムGX",
-    "set_code": "PROMO-240/SM-P",
-    "rarity": "P",
-    "buy_price": 2000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ピカチュウ",
-    "set_code": "PROMO-090/XY-P",
-    "rarity": "P",
-    "buy_price": 720000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ピカチュウ",
-    "set_code": "PROMO-229/BW-P",
-    "rarity": "P",
-    "buy_price": 1200000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ピカチュウ",
-    "set_code": "PROMO-279/XY-P",
-    "rarity": "P",
-    "buy_price": 3000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ピカチュウ",
-    "set_code": "PROMO-288/SM-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "207/XY-P",
-    "rarity": "P",
-    "buy_price": 1500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "208/XY-P",
-    "rarity": "P",
-    "buy_price": 1200000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "PROMO-230/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "PROMO-231/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "PROMO-274/XY-P",
-    "rarity": "P",
-    "buy_price": 700000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ポンチョを着たピカチュウ",
-    "set_code": "PROMO-275/XY-P",
-    "rarity": "P",
-    "buy_price": 600000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ポンチョを着たピカチュウ",
-    "set_code": "PROMO-207/XY-P",
-    "rarity": "P",
-    "buy_price": 2000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ポンチョを着たピカチュウ",
-    "set_code": "PROMO-208/XY-P",
-    "rarity": "P",
-    "buy_price": 1500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ポンチョを着たピカチュウ",
-    "set_code": "PROMO-230/XY-P",
-    "rarity": "P",
-    "buy_price": 2000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "マリオピカチュウ",
-    "set_code": "PROMO-293/XY-P",
-    "rarity": "P",
-    "buy_price": 800000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "マリオピカチュウ",
-    "set_code": "PROMO-294/XY-P",
-    "rarity": "P",
-    "buy_price": 2500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封マリオピカチュウ",
-    "set_code": "PROMO-294/XY-P",
-    "rarity": "P",
-    "buy_price": 3500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "メガトウキョーのピカチュウ",
-    "set_code": "204/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ルイージピカチュウ",
-    "set_code": "PROMO-295/XY-P",
-    "rarity": "P",
-    "buy_price": 500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ルイージピカチュウ",
-    "set_code": "PROMO-296/XY-P",
-    "rarity": "P",
-    "buy_price": 1300000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ルイージピカチュウ",
-    "set_code": "PROMO-296/XY-P",
-    "rarity": "P",
-    "buy_price": 2000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ミミッキュ",
-    "set_code": "PROMO-289/SM-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ミミッキュ",
-    "set_code": "PROMO-289/SM-P",
-    "rarity": "P",
-    "buy_price": 1200000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "【P】ミュウツーEX(BW-P)PROMO",
-    "set_code": null,
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ミュウツーGX",
-    "set_code": "PROMO-364/SM-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ミュウツーEX(XY-P)PROMO",
-    "set_code": null,
-    "rarity": "P",
-    "buy_price": 500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ブラッキー",
-    "set_code": "PROMO-140/XY-P",
-    "rarity": "P",
-    "buy_price": 800000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "レックウザVMAX",
-    "set_code": "s7R-083/067",
-    "rarity": "HR",
-    "buy_price": 650000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ギラティナEX",
-    "set_code": "PROMO-146/BW-P",
-    "rarity": "P",
-    "buy_price": 700000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "レックウザEX",
-    "set_code": "PROMO-145/BW-P",
-    "rarity": "P",
-    "buy_price": 1500000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "アセロラ",
-    "set_code": "PROMO-395/SM-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封サカキの計画",
-    "set_code": "※サカキ＆ペルシアン-277/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "サカキの計画(277/XY-P)※サカキ＆ペルシアン",
-    "set_code": null,
-    "rarity": "P",
-    "buy_price": 700000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "リーリエ",
-    "set_code": "SM4+-119/114",
-    "rarity": "SR",
-    "buy_price": 550000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "未開封ロケット団参上!",
-    "set_code": "※ムサシ＆コジロウ＆ニャース-278/XY-P",
-    "rarity": "P",
-    "buy_price": 1000000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
-  },
-  {
-    "card_name": "ロケット団参上！(278/XY-P)ムサシ＆コジロウ＆ニャース",
-    "set_code": null,
-    "rarity": "P",
-    "buy_price": 700000,
-    "sell_price": null,
-    "source_site": "フルコンプ秋葉原店",
-    "fetched_at": "2026-12-17T21:44:57.311475+00:00"
+    "fetched_at": "2026-12-18T21:32:09.135121+00:00"
   }
 ]
